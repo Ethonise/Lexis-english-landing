@@ -1,7 +1,7 @@
 # Lexis - English Learning Platform
 
 A responsive, modern landing page concept designed for an English language learning platform.
-Link: 
+Link: https://ethonise.github.io/Lexis-english-landing/
 ### Tech Stack
 * HTML5 (Semantic markup)
 * CSS3 (Custom properties, Flexbox/Grid, Responsive Design)
